@@ -28,7 +28,7 @@ module tb ();
 `endif
 
   // Replace tt_um_example with your module name:
-  tt_um_wiwiwiwiwiwi (
+  tt_um_tathonglau2005-crypto_wiwiwiwiwiwi (
 
       // Include power ports for the Gate Level test:
 `ifdef GL_TEST
